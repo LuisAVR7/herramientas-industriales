@@ -39,7 +39,7 @@ Añade un rebaje que permite trabajar en espacios muy reducidos, especialmente e
 
 ## Geometría de filo — los tres tipos definidos por Lindstrom
 
-Además de la geometría de cabeza, el filo puede cortar con tres perfiles distintos. Estas tres opciones son marca registrada de Lindstrom y establecen el estándar del rubro:
+Además de la geometría de cabeza, el filo puede cortar con tres perfiles distintos. Micro-Bevel® y Ultra-Flush® son marcas registradas de Lindstrom; las tres opciones establecen el estándar del rubro:
 
 ### Micro-Bevel®
 
@@ -51,13 +51,13 @@ Corte al ras. No deja rebaba visible pero sí una geometría mínima acorde a la
 
 ### Ultra-Flush®
 
-Corte ultra al ras — la geometría más precisa del rubro. Deja el extremo del lead cortado prácticamente sin rebaba, con un plano de corte perpendicular al eje del componente. Es la especificación exigida por los estándares más estrictos de aceptabilidad de ensambles electrónicos, especialmente los alcanzados por **IPC-A-610** (aceptabilidad de ensambles) e **IPC-J-STD-001** (requisitos de proceso soldado).
+Corte ultra al ras — la geometría más precisa del rubro. Deja el extremo del lead cortado prácticamente sin rebaba, con un plano de corte perpendicular al eje del componente. Es útil en ensambles con criterios estrictos de aceptabilidad, como los de **IPC-A-610** (aceptabilidad de ensambles) e **IPC-J-STD-001** (requisitos de proceso soldado). Esas normas no exigen una herramienta ni un tipo de corte, sino un resultado: largo admisible de la pata que sobresale, sin daño mecánico ni fisuras en la soldadura. Un corte más al ras facilita lograrlo.
 
 **Regla de selección práctica:**
 
 - Producción industrial general → Micro-Bevel®.
 - Ensamblaje electrónico estándar → Flush.
-- Ensamblaje bajo estándares IPC Class 2 o Class 3 → Ultra-Flush®.
+- Ensamblaje con exigencias de terminación más estrictas (por ejemplo, IPC Clase 3) → Ultra-Flush®, verificando siempre el resultado contra la norma y los planos del cliente.
 
 ## Cortantes por ángulo de corte
 
@@ -126,7 +126,7 @@ Para hilos duros específicos (piano wire, nitinol, resortes endurecidos) se usa
 
 Los cortantes de precisión están alcanzados directa o indirectamente por varios cuerpos normativos internacionales:
 
-- **IPC-A-610** — norma de aceptabilidad de ensambles electrónicos. Define visualmente cuándo un lead está bien cortado (limpio, sin daño mecánico) y cuándo no. Es la norma que justifica la existencia de la geometría Ultra-Flush®.
+- **IPC-A-610** — norma de aceptabilidad de ensambles electrónicos. Define visualmente cuándo un lead está bien cortado (limpio, sin daño mecánico) y cuándo no. No especifica qué herramienta usar: evalúa el resultado del corte.
 - **IPC-J-STD-001** — requisitos para ensambles electrónicos soldados. Complementa IPC-A-610.
 - **ISO 5745 / 5743** — dimensiones y requisitos generales para alicates. Los cortantes de precisión típicamente cumplen las durezas mínimas exigidas (55 HRC en filos, 42 HRC en agarre). Para el detalle completo ver el [satélite dedicado a la familia ISO de alicates](/blog/normas-iso-alicates-inoxidables-industrial).
 - **ANSI/ESD S20.20 y IEC 61340-5-1** — para versiones ESD-safe.
@@ -153,7 +153,7 @@ Seis criterios prácticos para seleccionar un cortante de precisión:
 
 1. **Rango de diámetro a cortar** — cubrir el rango del trabajo real sin sobredimensionar.
 2. **Tipo de material** — cobre estándar, cobre plateado, piano wire, nitinol, aleaciones especiales. Para materiales duros, cortante de carburo o reforzado M2 obligatorio.
-3. **Tipo de corte exigido por el estándar aplicable** — Micro-Bevel® para trabajo general, Flush para electrónica estándar, Ultra-Flush® para IPC Class 2/3.
+3. **Tipo de corte según el resultado exigido** — Micro-Bevel® para trabajo general, Flush para electrónica estándar, Ultra-Flush® cuando la terminación exigida es más estricta (por ejemplo, IPC Clase 3).
 4. **Geometría de cabeza según acceso** — ovalada para versatilidad, cónica para visión, con rebaje para espacios reducidos.
 5. **Ergonomía según intensidad de uso** — línea ERGO™ con muelle de retorno para volumen alto o trabajo bajo microscopio.
 6. **ESD-safe cuando el ambiente lo exige** — no negociable en EPA bajo ANSI/ESD S20.20 o IEC 61340-5-1.
@@ -162,7 +162,7 @@ Seis criterios prácticos para seleccionar un cortante de precisión:
 
 Los seis errores más frecuentes:
 
-1. **Elegir cortante sin considerar el estándar IPC aplicable** — Flush cuando el estándar exige Ultra-Flush®.
+1. **Elegir el tipo de corte sin mirar el resultado que exige la norma o el cliente** — un corte que deja rebaba o pata larga puede no cumplir los criterios de IPC-A-610 de la clase aplicable.
 2. **Usar cortante estándar en piano wire** — se desafila en pocas operaciones. Requiere carburo.
 3. **Comprar cortante estándar en operación con volumen intensivo** — la vida útil no justifica el ahorro. M2 o carburo compensan a mediano plazo.
 4. **Ignorar ESD-safe en EPA** — la herramienta funciona pero contamina la operación desde la auditoría.
@@ -171,7 +171,7 @@ Los seis errores más frecuentes:
 
 ## Cierre
 
-Los cortantes de precisión son una familia técnica con reglas propias: tres geometrías de cabeza, tres tipos de corte con estándares registrados (Micro-Bevel®, Flush, Ultra-Flush®), cuatro variantes especiales para materiales o aplicaciones específicas, versiones ergonómicas y ESD-safe según ambiente. Para las operaciones paraguayas alcanzadas por la industria maquiladora, la reparación técnica, la joyería profesional o el ensamblaje electrónico bajo estándares IPC, elegir el cortante correcto por aplicación no es una decisión estética — es la diferencia entre pasar auditoría y no pasarla, y entre una herramienta que dura miles de operaciones y una que se degrada en semanas.
+Los cortantes de precisión son una familia técnica con reglas propias: tres geometrías de cabeza, tres tipos de corte (Micro-Bevel®, Flush y Ultra-Flush®), cuatro variantes especiales para materiales o aplicaciones específicas, versiones ergonómicas y ESD-safe según ambiente. Para las operaciones paraguayas alcanzadas por la industria maquiladora, la reparación técnica, la joyería profesional o el ensamblaje electrónico bajo estándares IPC, elegir el cortante correcto por aplicación no es una decisión estética — es la diferencia entre pasar auditoría y no pasarla, y entre una herramienta que dura miles de operaciones y una que se degrada en semanas.
 
 Para profundizar en las otras tipologías de la categoría, ver el [pilar de herramientas de precisión](/blog/herramientas-de-precision-guia-introductoria) y los satélites complementarios sobre [estándares ESD S20.20 e IEC 61340-5-1](/blog/estandares-esd-herramientas-manuales-precision) y [familia ISO 5742-5746 para alicates](/blog/normas-iso-alicates-inoxidables-industrial).
 
